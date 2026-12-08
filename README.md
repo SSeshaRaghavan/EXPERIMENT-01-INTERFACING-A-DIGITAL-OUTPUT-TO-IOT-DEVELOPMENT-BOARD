@@ -2,13 +2,13 @@
 
 
 **DATE:**
-
+12-10-2026
 **NAME:**
-
+S Sesha Raghavan
 **ROLL NO:**
-
+212224040302
 **DEPARTMENT:**
-
+B.E CSE
 ## Aim
 
 To Interface a Digital output (LED) to ARM IOT development board and write a program to blink an LED.
